@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cítricas Fruits — Frutas cítricas frescas e selecionadas diretamente dos produtores com entrega rápida.">
+    <title>Frutas Cítricas Premium | Cítricas Fruits</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="titulo-01">
+        Frutas frescas todos os dias • Entrega rápida • Qualidade garantida
+    </header>
+
+    <nav class="navbar" aria-label="Navegação principal">
+
+        <button class="hamburger" id="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <a href="#inicio" class="logo">
+            🍋 Cítricas Fruits
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#beneficios">Benefícios</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li class="mobile-only"><a href="./pages/login/login.html">Login</a></li>
+            <li class="mobile-only"><a href="./pages/cadastro/cadastro.html">Cadastre-se</a></li>
+        </ul>
+
+        <div class="menu-buttons">
+            <a href="./pages/login/login.html" class="btn btn-login desktop-only">
+                Login
+            </a>
+            <a href="./pages/cadastro/cadastro.html" class="btn btn-cadastro desktop-only">
+                Cadastre-se
+            </a>
+
+            <button type="button" id="open-cart-btn" class="btn-carrinho" aria-label="Abrir carrinho de compras">
+                <span class="icon-cart" aria-hidden="true">🛒</span>
+                <span class="cart-label">Carrinho</span>
+                <span class="cart-badge" id="cart-count">0</span>
+            </button>
+        </div>
+
+    </nav>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <h1>Frutas Cítricas Premium</h1>
+                <p>
+                    Ricas em vitamina C, antioxidantes e sabor.
+                    Escolha frutas selecionadas diretamente dos melhores produtores.
+                </p>
+                <a href="#produtos" class="cta-button">
+                    Comprar Agora
+                </a>
+            </div>
+        </section>
+
+        <section class="beneficios" id="beneficios">
+            <div class="beneficio">
+                <span aria-hidden="true">💪</span>
+                <h3>Mais Imunidade</h3>
+                <p>Alta concentração de vitamina C.</p>
+            </div>
+            <div class="beneficio">
+                <span aria-hidden="true">🌱</span>
+                <h3>100% Natural</h3>
+                <p>Frutas selecionadas diariamente.</p>
+            </div>
+            <div class="beneficio">
+                <span aria-hidden="true">❤️</span>
+                <h3>Saúde</h3>
+                <p>Fontes naturais de antioxidantes.</p>
+            </div>
+            <div class="beneficio">
+                <span aria-hidden="true">🚚</span>
+                <h3>Entrega Rápida</h3>
+                <p>Receba em casa com segurança.</p>
+            </div>
+        </section>
+
+        <section class="produtos" id="produtos">
+            <h2>Nossas Frutas</h2>
+            <div class="grid-produtos" id="grid-produtos"></div>
+        </section>
+
+        <section class="cta">
+            <h2>Leve mais saúde para sua casa</h2>
+            <p>Frutas frescas, selecionadas e entregues com qualidade.</p>
+            <button type="button" id="cta-order-btn">Fazer Pedido</button>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <p>&copy; 2026 Frutas Cítricas Premium - Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Carrinho Lateral -->
+    <div id="cart-backdrop" class="cart-backdrop hidden"></div>
+    <aside id="cart-drawer" class="cart-drawer hidden" aria-label="Carrinho de compras">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button type="button" id="close-cart-btn" class="cart-close" aria-label="Fechar carrinho">✕</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Subtotal</span>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+            <button type="button" id="checkout-btn" class="cart-checkout-btn">Finalizar Pedido</button>
+        </div>
+    </aside>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
